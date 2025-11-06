@@ -2,6 +2,8 @@
 
 A behavioral insight engine that analyzes Instagram reels and posts to understand emotional patterns and behavioral trends using AI/NLP.
 
+https://github.com/JarinJV/mini-project-BM/blob/main/mini-project-BM.mp4
+
 ## 🌟 Project Overview
 
 ReelSense processes your Instagram content history to extract:

@@ -2,7 +2,7 @@
 
 A behavioral insight engine that analyzes Instagram reels and posts to understand emotional patterns and behavioral trends using AI/NLP.
 
-https://github.com/JarinJV/mini-project-BM/blob/main/mini-project-BM.mp4
+https://github.com/user-attachments/assets/649589a9-4611-433a-99b2-f6c6548dfa62
 
 ## 🌟 Project Overview
 
